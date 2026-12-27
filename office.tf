@@ -73,7 +73,7 @@ resource "aws_security_group" "files_door" {
     from_port   = 445
     to_port     = 445
     protocol    = "tcp"
-    cidr_blocks = ["0.0.0.0/0"]
+    cidr_blocks = ["10.1.0.0/16"]
   }
 }
 
